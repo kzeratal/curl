@@ -14,3 +14,6 @@ jobs:
         run: cmake --build build -j4 --target curl testdeps
       - name: run test 1675
         run: cd build/tests && perl ../../tests/runtests.pl -v 1675
+      - name: show logs
+        if: always()
+        run: cd build/tests/log && cat stdout1675 stderr1675 || true

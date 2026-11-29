@@ -216,6 +216,7 @@ static CURLcode test_unit1675(const char *arg)
       { "[fe80::1%eth0]@example.com]", NULL, NULL }, /* trailing data */
       { "[1::2:3:4:5:6:7]", "[1:0:2:3:4:5:6:7]", NULL },
       { "[::ffff:7f00:1]", "[::ffff:127.0.0.1]", NULL },
+      { "[0:0:0:0:0:ffff:7f00:1]", "[::ffff:127.0.0.1]", NULL },
       { "[::a:b]", "[::0.10.0.11]", NULL },
       { "[]", NULL, NULL }, /* empty */
     };
